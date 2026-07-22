@@ -1,0 +1,55 @@
+const String appLogo = 'assets/images/image 462.svg';
+const String splashTopPizza = 'assets/images/image 463.svg';
+const String splashBurger = 'assets/images/image 464.svg';
+const String splashSandwich = 'assets/images/image 470.svg';
+const String splashBottomPizza = 'assets/images/image 471.svg';
+const String onboarding1 = 'assets/images/onb1.svg';
+const String onboarding2 = 'assets/images/onb2.svg';
+const String onboarding3 = 'assets/images/onb3.svg';
+const String vector = 'assets/images/boxicons_edit.svg';
+
+// const String otp = 'assets/images/opt.svg';
+// const String locationScreen = 'assets/images/locationscreen.svg';
+// const String locationMap = 'assets/images/location.svg';
+// const String notification = 'assets/images/notification.svg';
+const String bt1 = 'assets/images/bt1.svg';
+const String bt2 = 'assets/images/bt2.svg';
+const String bt3 = 'assets/images/bt3.svg';
+const String bt4 = 'assets/images/bt4.svg';
+// const String homeBanner = 'assets/images/image 13.svg';
+// const String categoryTasty = 'assets/images/Frame 1984080581 (1).svg';
+// const String categoryFood = 'assets/images/Frame 1984080583.svg';
+// const String categoryHealthy = 'assets/images/Frame 1984080584.svg';
+// const String categoryRestaurant = 'assets/images/Frame 1984080585.svg';
+// const String restaurantBowl = 'assets/images/image 473.svg';
+// const String restaurantCurry = 'assets/images/image 480.svg';
+// const String restaurantPizza = 'assets/images/image 472.svg';
+// const String restaurantBurger = 'assets/images/image 480 (1).svg';
+// const String foodBiryani = 'assets/images/image 474.svg';
+// const String foodBurger = 'assets/images/image 475.svg';
+// const String foodPizza = 'assets/images/image 476.svg';
+// const String foodDessert = 'assets/images/image 483.svg';
+// const String foodBeverage = 'assets/images/image 484.svg';
+// const String foodSouthIndian = 'assets/images/image 485.svg';
+// const String foodIceCream = 'assets/images/image 498.svg';
+// const String popularChickenBiryani = 'assets/images/image 501.svg';
+// const String popularNoodles = 'assets/images/image 502.svg';
+// const String emptyCartImage = 'assets/images/image 510.svg';
+
+
+const String sampleFish = 'assets/images/sample.png';
+const String sampleShop = 'assets/images/shp_1.jpg';
+const String sampleShop2 = 'assets/images/shp_2.jpeg';
+const String sampleShop3 = 'assets/images/shp_3.avif';
+const String sampleFish1 = 'assets/images/shp_2.jpeg';
+
+const String seafish = 'assets/images/sea_exotic.webp';
+const String frsh = 'assets/images/fresh.png';
+const String shell = 'assets/images/shell.png';
+const String crab = 'assets/images/crab.webp';
+const String squid = 'assets/images/squid.webp';
+const String prawns = 'assets/images/tiger_prwan.png';
+const String exotic = 'assets/images/sea_exotic.webp';
+const String rohu = 'assets/images/rohu.webp';
+const String fishCurry = 'assets/images/fish_curry.jpg';
+const String fishPickle = 'assets/images/fish_pickle.jpg';
